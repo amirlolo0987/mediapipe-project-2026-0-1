@@ -1,0 +1,4 @@
+.venv/
+src/*
+!src/app_win.py
+.vscode/
